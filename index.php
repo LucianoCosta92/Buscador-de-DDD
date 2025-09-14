@@ -25,7 +25,6 @@
     <section id="resultado">
         <h2>Resultado da busca [DDD=<?=$ddd?>]</h2>
         <?php
-            // $ddd = $_POST['ddd'];
             $url = "https://brasilapi.com.br/api/ddd/v1/".$ddd;
             $dados = json_decode(@file_get_contents($url), true);
 
