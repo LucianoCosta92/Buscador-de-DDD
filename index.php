@@ -8,14 +8,14 @@
 </head>
 <body>
     <?php
-        $ddd = $_POST['ddd'];
+        $ddd = $_POST['ddd'] ?? 00;
     ?>
     <main>
         <h1>Buscador de DDD</h1>
         <form action="<?=$_SERVER['PHP_SELF']?>" method="post">
             <p>
                 <label for="ddd">DDD:</label>
-                <input type="number" maxlength="2" placeholder="Digite o DDD" name="ddd" id="ddd" required>
+                <input type="text" maxlength="2" placeholder="Digite o DDD" name="ddd" id="ddd" required>
             </p>
             <p>
                 <input type="submit" value="Pesquisar">
